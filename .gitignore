@@ -1,0 +1,15 @@
+# Secrets / local config
+.env
+
+# Editor / agent
+.claude/
+
+# Python virtualenv
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Generated document output
+unsiloed_output/
